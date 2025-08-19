@@ -12,3 +12,5 @@ Was made with Godot 4.4.1 (stable)
 
 ## Code Quality
 - I discovered signals to late and it is mistake not to use them
+- Many nodes aren't separated because of lazynes and hurry
+- No folders because of unseparated nodes
